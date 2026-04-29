@@ -244,6 +244,21 @@
       "name": "Vee Boonyasak",
       "file": "vee-boonyasak",
       "type": "survivors"
+    },
+    {
+      "name": "Dustin Henderson",
+      "file": "dustin-henderson",
+      "type": "survivors"
+    },
+    {
+      "name": "Eleven",
+      "file": "eleven",
+      "type": "survivors"
+    },
+    {
+      "name": "Kwon Tae-Young",
+      "file": "kwon-tae-young",
+      "type": "survivors"
     }
   ],
   "killers": [
@@ -450,6 +465,11 @@
     {
       "name": "The Krasue",
       "file": "the-krasue",
+      "type": "killers"
+    },
+    {
+      "name": "The First",
+      "file": "the-first",
       "type": "killers"
     }
   ],
@@ -1098,6 +1118,42 @@
       {
         "name": "Road Life",
         "file": "road-life.webp"
+      },
+      {
+        "name": "Bada Bada Boom",
+        "file": "bada-bada-boom.webp"
+      },
+      {
+        "name": "Change of Plan",
+        "file": "change-of-plan.webp"
+      },
+      {
+        "name": "Teamwork: Full Circuit",
+        "file": "teamwork-full-circuit.webp"
+      },
+      {
+        "name": "Extrasensory Perception",
+        "file": "extrasensory-perception.webp"
+      },
+      {
+        "name": "Teamwork: Soft-Spoken",
+        "file": "teamwork-soft-spoken.webp"
+      },
+      {
+        "name": "We See You",
+        "file": "we-see-you.webp"
+      },
+      {
+        "name": "A Place For Us",
+        "file": "a-place-for-us.webp"
+      },
+      {
+        "name": "Five Moves Ahead",
+        "file": "five-moves-ahead.webp"
+      },
+      {
+        "name": "Flow State",
+        "file": "flow-state.webp"
       }
   ],
     "killers": [
@@ -1644,6 +1700,18 @@
       {
         "name": "Wandering Eye",
         "file": "wandering-eye.webp"
+      },
+      {
+        "name": "Hex: Hive Mind",
+        "file": "hex-hive-mind.webp"
+      },
+      {
+        "name": "Secret Project",
+        "file": "secret-project.webp"
+      },
+      {
+        "name": "Turn Back The Clock",
+        "file": "turn-back-the-clock.webp"
       }
     ]
   }
